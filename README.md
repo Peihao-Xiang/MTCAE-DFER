@@ -34,7 +34,7 @@ The differences between the following four frameworks: (a) Autoencoder-Based Sin
 
 <p align="center">
   <img src="Images/MTCAE-DFER Flowchart.png" width=70%> <br>
-  Fig. 3 The architecture of MultiMAE-DER.
+  Fig. 3 The architecture of MTCAE-DFER.
 </p>
 
 ## Main Results
